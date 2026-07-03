@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EsSEAntials | SEA College Student Council</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-brand">
+            <img class="logo-img" src="image.png" onerror="this.src='https://via.placeholder.com/75?text=SEA'" alt="SEA CSC Logo">
+            <div class="header-text">
+                <h1>EsSEAntials Inventory</h1>
+                <p>School of Engineering and Architecture College Student Council</p>
+            </div>
+        </div>
+        <div class="header-right">
+            <div class="header-socials">
+                <a href="mailto:HAUCSCSEA.2026.2027@GMAIL.COM" class="social-link"><i class="fa-solid fa-envelope"></i> Gmail</a>
+                <a href="https://www.facebook.com/HAUSEACSC" target="_blank" class="social-link"><i class="fa-brands fa-facebook"></i> Facebook</a>
+                <a href="https://instagram.com/HAUSEACSC" target="_blank" class="social-link"><i class="fa-brands fa-instagram"></i> Instagram</a>
+            </div>
+            <div class="availability-disclaimer">
+                <i class="fa-solid fa-circle-exclamation"></i>
+                <span>Please message us via our Facebook page first to double check item availability.</span>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        
+        <div id="catalog-view" class="view active">
+            <div class="category-nav">
+                <button id="tab-calculators" class="tab-btn active" onclick="switchCategory('calculators')"><i class="fa-solid fa-calculator"></i> Scientific Calculators</button>
+                <button id="tab-drafting" class="tab-btn" onclick="switchCategory('drafting')"><i class="fa-solid fa-compass-drafting"></i> T-Squares & Triangles</button>
+            </div>
+            
+            <div class="grid" id="inventory-grid"></div>
+        </div>
+
+        <div id="rules-view" class="view">
+            <button class="btn btn-secondary" onclick="changeScreen('catalog-view')"><i class="fa-solid fa-arrow-left"></i> Back to Live Inventory</button>
+            
+            <div class="rules-panel">
+                <h3 class="rules-title"><i class="fa-solid fa-list-check"></i> Borrowing Steps & Guidelines</h3>
+                <ul class="steps-list">
+                    <li class="step-item">
+                        <div class="step-number">1</div>
+                        <h4>Message the Facebook Page</h4>
+                        <p>Send a direct message to the official EsSEAntials Facebook page stating the specific model item you need.</p>
+                    </li>
+                    <li class="step-item">
+                        <div class="step-number">2</div>
+                        <h4>Proceed to the CSC Office</h4>
+                        <p>Once your reservation is confirmed via chat, head to the office located at the APS 3rd Floor, near the bridge.</p>
+                        <em>Desk schedule: 8:00 AM – 5:00 PM</em>
+                    </li>
+                    <li class="step-item">
+                        <div class="step-number">3</div>
+                        <h4>Verification & ID Collateral</h4>
+                        <p>Review the standard agreements, sign the physical Borrowing Logbook, and leave your valid HAU Student ID with the officer.</p>
+                    </li>
+                    <li class="step-item">
+                        <div class="step-number">4</div>
+                        <h4>Receive Borrowed Item</h4>
+                        <p>Inspect the device details before leaving. Remember, all gear is strictly provisioned for on-campus configurations only.</p>
+                    </li>
+                    <li class="step-item">
+                        <div class="step-number">5</div>
+                        <h4>Timely Return Checkpoint</h4>
+                        <p>Return your assigned equipment back to the desk on the same day prior to the closing cutoff time.</p>
+                        <em>Strict Return Deadline: 5:00 PM daily</em>
+                    </li>
+                    <li class="steps-link">
+                        <div class="step-number">6</div>
+                        <a href="https://www.facebook.com/profile.php?id=61577946668593" target="_blank" class="btn">
+                            <i class="fa-brands fa-facebook"></i> Message Us Now
+                        </a>
+                    </li>
+                </ul>
+
+                <h3 class="rules-title" style="color: var(--danger-red); border-bottom-color: #fecaad;"><i class="fa-solid fa-triangle-exclamation"></i> Important Rules & Penalties</h3>
+                
+                <div class="policy-section">
+                    <h4>Eligibility Constraints</h4>
+                    <ul>
+                        <li>Exclusively accessible to currently enrolled students under the School of Engineering and Architecture (SEA).</li>
+                        <li>Possession and deposit of an authentic HAU Student ID is mandatory.</li>
+                    </ul>
+                </div>
+
+                <div class="policy-section">
+                    <h4>Borrowing Terms & Limits</h4>
+                    <ul>
+                        <li>Each individual student is capped at a maximum of <strong>5 lending transactions per month</strong>.</li>
+                        <li>Same-day return guidelines apply unconditionally unless otherwise specified.</li>
+                    </ul>
+                </div>
+
+                <div class="policy-section" style="border-left-color: var(--danger-red);">
+                    <h4>Late Returns & Device Care</h4>
+                    <ul>
+                        <li>Any device return logs registered past 5:00 PM or kept overnight will be automatically penalized as late.</li>
+                        <li>Accumulating <strong>3 late marks</strong> will result in a temporary suspension of all borrowing network privileges.</li>
+                        <li>Instruments must be turned in clean. Please ensure drafting surfaces are thoroughly cleared of any ink or graphite residues.</li>
+                    </ul>
+                </div>
+
+                <div class="policy-section" style="border-left-color: var(--danger-red);">
+                    <h4>Loss & Damage Liability</h4>
+                    <ul>
+                        <li>Borrowers bear absolute liability for damage issues. Consequences require either an exact device model replacement or matching component compensation payments.</li>
+                        <li>Unresolved violations escalate directly to council management and corresponding academic department supervisors.</li>
+                    </ul>
+                </div>
+
+                <div class="policy-section">
+                    <h4>Reporting Protocols</h4>
+                    <ul>
+                        <li>Immediate damage system failures must be flagged right away to counter attendants or submitted directly via the official EsSEAntials Facebook channel page.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
